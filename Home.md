@@ -1,1 +1,1 @@
-Welcome to the libimobiledevice wiki!
+Project Homepage: http://www.libimobiledevice.org
