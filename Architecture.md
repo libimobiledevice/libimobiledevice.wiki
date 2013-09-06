@@ -1,0 +1,1 @@
+![Architecture](http://www.libimobiledevice.org/am-stack-fig-4.png)
